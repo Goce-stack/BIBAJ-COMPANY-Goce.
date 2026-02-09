@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БИБАЈ КОМПАНИ - Градиме сигурна иднина</title>
+    <link rel="stylesheet" href="templatemo-prism-flux.css">
+    <style>
+        .loader.hidden { display: none !important; }
+        .language-switcher { display: flex; gap: 5px; align-items: center; }
+        .lang-btn { background: rgba(138, 43, 226, 0.2); border: 1px solid var(--accent-purple); color: var(--text-primary); padding: 5px 12px; border-radius: 5px; cursor: pointer; transition: all 0.3s; font-size: 12px; font-weight: 600; }
+        .lang-btn:hover { background: rgba(138, 43, 226, 0.4); }
+        .lang-btn.active { background: var(--accent-purple); color: white; }
+        .nav-container { padding: 12px 20px !important; }
+        .logo-text { font-size: 20px !important; }
+        .logo-icon { width: 35px !important; height: 35px !important; margin-right: 10px !important; }
+        .prism-shape { width: 24px !important; height: 24px !important; }
+        .nav-menu { gap: 5px !important; }
+        .nav-menu a { padding: 8px 15px !important; font-size: 13px !important; }
+    </style>
+</head>
+<body>
+    <script>
+        setTimeout(function() {
+            var loader = document.getElementById('loader');
+            if (loader) loader.style.display = 'none';
+        }, 1000);
+    </script>
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-prism">
+                <div class="prism-face"></div>
+                <div class="prism-face"></div>
+                <div class="prism-face"></div>
+            </div>
+            <div style="color: var(--accent-purple); font-size: 18px; text-transform: uppercase; letter-spacing: 3px;" data-translate="loading">Градиме иднина...</div>
+        </div>
+    </div>
+
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-prism">
+                        <div class="prism-shape"></div>
+                    </div>
+                </div>
+                <span class="logo-text">
+                    <span class="prism">BIBAJ</span>
+                    <span class="flux">COMPANY</span>
+                </span>
+            </a>
+            
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link active" data-translate="nav_home">Почетна</a></li>
+                <li><a href="#about" class="nav-link" data-translate="nav_about">За Нас</a></li>
+                <li><a href="team.html" class="nav-link" data-translate="nav_team">Тим</a></li>
+                <li><a href="#services" class="nav-link" data-translate="nav_services">Услуги</a></li>
+                <li><a href="#projects" class="nav-link" data-translate="nav_projects">Проекти</a></li>
+                <li><a href="gallery.html" class="nav-link" data-translate="nav_gallery">Галерија</a></li>
+                <li><a href="licenses.html" class="nav-link" data-translate="nav_licenses">Лиценци</a></li>
+                <li><a href="machinery.html" class="nav-link" data-translate="nav_machinery">Механизација</a></li>
+                <li><a href="#contact" class="nav-link" data-translate="nav_contact">Контакт</a></li>
+                <li class="language-switcher">
+                    <button class="lang-btn active" data-lang="mk">MK</button>
+                    <button class="lang-btn" data-lang="sq">SQ</button>
+                    <button class="lang-btn" data-lang="en">EN</button>
+                    <button class="lang-btn" data-lang="fr">FR</button>
+                </li>
+            </ul>
+            
+            <div class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+        <div class="carousel-container">
+            <div class="carousel" id="carousel"></div>
+            <div class="carousel-controls">
+                <button class="carousel-btn" id="prevBtn">‹</button>
+                <button class="carousel-btn" id="nextBtn">›</button>
+            </div>
+            <div class="carousel-indicators" id="indicators"></div>
+        </div>
+    </section>
+
+    <section class="philosophy-section" id="about">
+        <div class="philosophy-container">
+            <div class="prism-line"></div>
+            <h2 class="philosophy-headline" data-translate="about_title">Кои сме ние</h2>
+            <p class="philosophy-subheading" data-translate="about_desc">БИБАЈ КОМПАНИ е градежна компанија која успешно работи во областа на инфраструктурни и надземни градежни проекти. Со силна визија и континуирани инвестиции во механизација, кадар и технологија, станавме препознатлива фирма која гради со квалитет и доверба.</p>
+            <div class="philosophy-pillars">
+                <div class="pillar">
+                    <div class="pillar-icon">🏗️</div>
+                    <h3 class="pillar-title" data-translate="pillar1_title">Квалитет</h3>
+                    <p class="pillar-description" data-translate="pillar1_desc">Сопствена механизација – багери, камиони, ролери, виљушкари и друга опрема за брза и ефикасна работа. Стручен и искусен тим – инженери, оператори, техничари, мајстори.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon">🛡️</div>
+                    <h3 class="pillar-title" data-translate="pillar2_title">Сигурност</h3>
+                    <p class="pillar-description" data-translate="pillar2_desc">Професионална изведба и организација со високи стандарди за безбедност и квалитет. Точност во рокови и целосна поддршка за клиентите.</p>
+                </div>
+                <div class="pillar">
+                    <div class="pillar-icon">⚡</div>
+                    <h3 class="pillar-title" data-translate="pillar3_title">Брзина</h3>
+                    <p class="pillar-description" data-translate="pillar3_desc">Ефикасна реализација на проекти со напредна механизација и искусен тим. Од првична идеја до завршен проект – со нас градите без грижа.</p>
+                </div>
+            </div>
+            <div class="philosophy-particles" id="particles"></div>
+        </div>
+    </section>
+
+    <section class="stats-section" id="services">
+        <div class="section-header">
+            <h2 class="section-title" data-translate="services_title">Нашите Услуги</h2>
+            <p class="section-subtitle" data-translate="services_subtitle">Комплетни градежни решенија за сите типови проекти</p>
+        </div>
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🛣️</div>
+                <h3 class="stat-label" data-translate="service1_title">Ниско Градба</h3>
+                <p class="stat-description" data-translate="service1_desc">Патишта и улици, водоводни и канализациски системи, земјени и тампонирачки работи, подготовка на терен, дренажи и асфалтирање.</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🏢</div>
+                <h3 class="stat-label" data-translate="service2_title">Високо Градба</h3>
+                <p class="stat-description" data-translate="service2_desc">Куќи и индивидуални објекти, станбени згради, деловни простории, индустриски објекти, хали и магацини.</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🔧</div>
+                <h3 class="stat-label" data-translate="service3_title">Реконструкции</h3>
+                <p class="stat-description" data-translate="service3_desc">Обнова и доградба на постоечки објекти, реконструкција на фасади, адаптација на простории, статички и конструктивни санации.</p>
+            </div>
+            <div class="stat-card">
+                <div class="stat-icon">🚜</div>
+                <h3 class="stat-label" data-translate="service4_title">Механизација</h3>
+                <p class="stat-description" data-translate="service4_desc">Изнајмување професионална градежна механизација со оператор: багери, камиони, градежни ролери, лопатари, виљушкари.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="skills-section" id="projects">
+        <div class="skills-container">
+            <div class="section-header">
+                <h2 class="section-title" data-translate="projects_title">Нашите Проекти</h2>
+                <p class="section-subtitle" data-translate="projects_subtitle">Нашето искуство зборува за нас</p>
+            </div>
+            <div class="philosophy-subheading" style="text-align: center; max-width: 800px; margin: 0 auto 3rem;" data-translate="projects_desc">Работиме на мали, средни и големи проекти ширум регионот:</div>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <div class="stat-icon">🏗️</div>
+                    <h3 class="stat-label" data-translate="project1_title">Инфраструктура</h3>
+                    <p class="stat-description" data-translate="project1_desc">Изведба на улици, патишта и инфраструктура со највисоки стандарди на квалитет.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏘️</div>
+                    <h3 class="stat-label" data-translate="project2_title">Станбени Објекти</h3>
+                    <p class="stat-description" data-translate="project2_desc">Станбени и деловни објекти изведени со прецизност и професионализам.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏡</div>
+                    <h3 class="stat-label" data-translate="project3_title">Приватни Куќи</h3>
+                    <p class="stat-description" data-translate="project3_desc">Приватни куќи и луксузни вили градени според највисоки стандарди.</p>
+                </div>
+                <div class="stat-card">
+                    <div class="stat-icon">🏭</div>
+                    <h3 class="stat-label" data-translate="project4_title">Индустриски Објекти</h3>
+                    <p class="stat-description" data-translate="project4_desc">Индустриски објекти, хали и реконструкции на стари градби.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact-section" id="contact">
+        <div class="section-header">
+            <h2 class="section-title" data-translate="contact_title">Контактирајте Не</h2>
+            <p class="section-subtitle" data-translate="contact_subtitle">За понуди, консултации или закажување проект – стоиме на располагање</p>
+        </div>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <h3 data-translate="contact_address">Адреса</h3>
+                    <p>ИЛИРИЈА ГР.ПАЗ.КАТ, ТЕТОВО, Тетово, Република Северна Македонија</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <h3 data-translate="contact_phone">Телефон</h3>
+                    <p>+389 44/331-383</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">📧</div>
+                    <h3 data-translate="contact_email">Е-пошта</h3>
+                    <p>info@bibaj.mk</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🕒</div>
+                    <h3 data-translate="contact_hours">Работно Време</h3>
+                    <p data-translate="contact_hours_time">Пон – Саб / 08:00 – 17:00</p>
+                </div>
+            </div>
+            <div class="contact-form-container">
+                <form id="contactForm" class="contact-form">
+                    <div class="form-group">
+                        <input type="text" name="name" data-translate-placeholder="form_name" placeholder="Вашето Име" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" data-translate-placeholder="form_email" placeholder="Е-пошта" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="tel" name="phone" data-translate-placeholder="form_phone" placeholder="Телефон">
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" data-translate-placeholder="form_message" placeholder="Вашата Порака" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn" data-translate="form_submit">Испрати Порака</button>
+                </form>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem; font-size: 1.5rem; color: var(--accent-cyan);">
+            <strong data-translate="footer_slogan">БИБАЈ КОМПАНИ – Со нас градите без грижа</strong>
+        </div>
+    </section>
+
+    <script src="translations.js"></script>
+    <script src="templatemo-prism-scripts.js"></script>
+</body>
+</html>

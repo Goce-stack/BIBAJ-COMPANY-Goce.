@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерија - БИБАЈ КОМПАНИ</title>
+    <link rel="stylesheet" href="templatemo-prism-flux.css">
+    <style>
+        .loader.hidden { display: none !important; }
+        .language-switcher { display: flex; gap: 5px; align-items: center; }
+        @media (max-width: 768px) {
+            .language-switcher { position: fixed; bottom: 20px; right: 15px; z-index: 9999; }
+        }
+        .lang-btn { background: rgba(138, 43, 226, 0.2); border: 1px solid var(--accent-purple); color: var(--text-primary); padding: 5px 12px; border-radius: 5px; cursor: pointer; transition: all 0.3s; font-size: 12px; font-weight: 600; }
+        .lang-btn:hover { background: rgba(138, 43, 226, 0.4); }
+        .lang-btn.active { background: var(--accent-purple); color: white; }
+        .home-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 30px; background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue)); border: none; border-radius: 30px; color: var(--text-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(153, 69, 255, 0.3); margin: 30px auto; }
+        .home-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(153, 69, 255, 0.5); }
+        .gallery-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 20px; max-width: 1400px; margin: 0 auto; padding: 20px; }
+        .gallery-item { position: relative; overflow: hidden; border-radius: 15px; border: 2px solid var(--metal-dark); background: var(--carbon-dark); transition: all 0.3s ease; cursor: pointer; }
+        .gallery-item:hover { transform: translateY(-5px); border-color: var(--accent-purple); box-shadow: 0 10px 30px rgba(153, 69, 255, 0.3); }
+        .gallery-item img { width: 100%; height: 250px; object-fit: cover; display: block; }
+        .gallery-item:hover img { transform: scale(1.05); }
+        .lightbox { display: none; position: fixed; z-index: 10000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.95); }
+        .lightbox.active { display: flex; align-items: center; justify-content: center; }
+        .lightbox img { max-width: 90%; max-height: 90%; object-fit: contain; }
+        .lightbox-close { position: absolute; top: 20px; right: 40px; color: white; font-size: 40px; cursor: pointer; }
+        .lightbox-close:hover { color: var(--accent-purple); }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-prism">
+                        <div class="prism-shape"></div>
+                    </div>
+                </div>
+                <span class="logo-text">
+                    <span class="prism">BIBAJ</span>
+                    <span class="flux">COMPANY</span>
+                </span>
+            </a>
+            
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="mk">MK</button>
+                <button class="lang-btn" data-lang="sq">SQ</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="philosophy-section" style="padding: 80px 20px 60px;">
+        <div class="philosophy-container" style="max-width: 1400px;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+            
+            <h2 class="philosophy-headline" style="font-size: 42px; margin-bottom: 15px;" data-translate="gallery_title">Галерија</h2>
+            <p class="philosophy-subheading" style="margin-bottom: 40px;" data-translate="gallery_subtitle">Нашите проекти во слики</p>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" onclick="openLightbox('images/132722653_1936892833183281_5917227541696466673_n.jpg')"><img src="images/132722653_1936892833183281_5917227541696466673_n.jpg" alt="Проект 1"></div>
+                <div class="gallery-item" onclick="openLightbox('images/133337477_3750609848331868_3633319857743543388_n.jpg')"><img src="images/133337477_3750609848331868_3633319857743543388_n.jpg" alt="Проект 2"></div>
+                <div class="gallery-item" onclick="openLightbox('images/133517672_782222299174181_260554803169899990_n.jpg')"><img src="images/133517672_782222299174181_260554803169899990_n.jpg" alt="Проект 3"></div>
+                <div class="gallery-item" onclick="openLightbox('images/20161216_205039.jpg')"><img src="images/20161216_205039.jpg" alt="Проект 4"></div>
+                <div class="gallery-item" onclick="openLightbox('images/56866323_813563969013605_5457030874719584256_n.jpg')"><img src="images/56866323_813563969013605_5457030874719584256_n.jpg" alt="Проект 5"></div>
+                <div class="gallery-item" onclick="openLightbox('images/57088252_813563892346946_2707674072048730112_n.jpg')"><img src="images/57088252_813563892346946_2707674072048730112_n.jpg" alt="Проект 6"></div>
+                <div class="gallery-item" onclick="openLightbox('images/77238867_785471761904192_5818718742254714880_n.jpg')"><img src="images/77238867_785471761904192_5818718742254714880_n.jpg" alt="Проект 7"></div>
+                <div class="gallery-item" onclick="openLightbox('images/77279158_2801222989940267_4614343099945058304_n.jpg')"><img src="images/77279158_2801222989940267_4614343099945058304_n.jpg" alt="Проект 8"></div>
+                <div class="gallery-item" onclick="openLightbox('images/78053923_2510891282512250_1011795454855217152_n.jpg')"><img src="images/78053923_2510891282512250_1011795454855217152_n.jpg" alt="Проект 9"></div>
+                <div class="gallery-item" onclick="openLightbox('images/95668329_670683480174180_7272282837980545024_n.jpg')"><img src="images/95668329_670683480174180_7272282837980545024_n.jpg" alt="Проект 10"></div>
+                <div class="gallery-item" onclick="openLightbox('images/95893527_165703984819398_4733687454983258112_n.jpg')"><img src="images/95893527_165703984819398_4733687454983258112_n.jpg" alt="Проект 11"></div>
+                <div class="gallery-item" onclick="openLightbox('images/95985325_263824394760225_6491372236409143296_n.jpg')"><img src="images/95985325_263824394760225_6491372236409143296_n.jpg" alt="Проект 12"></div>
+                <div class="gallery-item" onclick="openLightbox('images/97540781_2676546539338245_32496388281466880_n.jpg')"><img src="images/97540781_2676546539338245_32496388281466880_n.jpg" alt="Проект 13"></div>
+                <div class="gallery-item" onclick="openLightbox('images/98270933_801094830299136_7783004545973485568_n.jpg')"><img src="images/98270933_801094830299136_7783004545973485568_n.jpg" alt="Проект 14"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG_6394.jpeg')"><img src="images/IMG_6394.jpeg" alt="Проект 15"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG_6407.jpeg')"><img src="images/IMG_6407.jpeg" alt="Проект 16"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0001.jpg')"><img src="images/IMG-20260209-WA0001.jpg" alt="Проект 17"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0002.jpg')"><img src="images/IMG-20260209-WA0002.jpg" alt="Проект 18"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0003.jpg')"><img src="images/IMG-20260209-WA0003.jpg" alt="Проект 19"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0004.jpg')"><img src="images/IMG-20260209-WA0004.jpg" alt="Проект 20"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0005.jpg')"><img src="images/IMG-20260209-WA0005.jpg" alt="Проект 21"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0006.jpg')"><img src="images/IMG-20260209-WA0006.jpg" alt="Проект 22"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0007.jpg')"><img src="images/IMG-20260209-WA0007.jpg" alt="Проект 23"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0008.jpg')"><img src="images/IMG-20260209-WA0008.jpg" alt="Проект 24"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0009.jpg')"><img src="images/IMG-20260209-WA0009.jpg" alt="Проект 25"></div>
+                <div class="gallery-item" onclick="openLightbox('images/IMG-20260209-WA0010.jpg')"><img src="images/IMG-20260209-WA0010.jpg" alt="Проект 26"></div>
+                <div class="gallery-item" onclick="openLightbox('images/thumbnail.jpg')"><img src="images/thumbnail.jpg" alt="Проект 27"></div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+        </div>
+    </section>
+
+    <div class="lightbox" id="lightbox">
+        <span class="lightbox-close" onclick="closeLightbox()">&times;</span>
+        <img id="lightbox-img" src="" alt="">
+    </div>
+
+    <script>
+        function openLightbox(src) {
+            document.getElementById('lightbox').classList.add('active');
+            document.getElementById('lightbox-img').src = src;
+        }
+        function closeLightbox() {
+            document.getElementById('lightbox').classList.remove('active');
+        }
+        document.getElementById('lightbox').addEventListener('click', function(e) {
+            if (e.target === this) closeLightbox();
+        });
+    </script>
+
+    <script src="translations.js"></script>
+</body>
+</html>

@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Механизација - БИБАЈ КОМПАНИ</title>
+    <link rel="stylesheet" href="templatemo-prism-flux.css">
+    <style>
+        .loader.hidden { display: none !important; }
+        .language-switcher { display: flex; gap: 5px; align-items: center; }
+        @media (max-width: 768px) {
+            .language-switcher { position: fixed; bottom: 20px; right: 15px; z-index: 9999; }
+        }
+        .lang-btn { background: rgba(138, 43, 226, 0.2); border: 1px solid var(--accent-purple); color: var(--text-primary); padding: 5px 12px; border-radius: 5px; cursor: pointer; transition: all 0.3s; font-size: 12px; font-weight: 600; }
+        .lang-btn:hover { background: rgba(138, 43, 226, 0.4); }
+        .lang-btn.active { background: var(--accent-purple); color: white; }
+        .home-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 30px; background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue)); border: none; border-radius: 30px; color: var(--text-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(153, 69, 255, 0.3); margin: 30px auto; }
+        .home-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(153, 69, 255, 0.5); }
+        .machine-item { background: linear-gradient(135deg, rgba(42, 42, 42, 0.5), rgba(26, 26, 26, 0.8)); border: 1px solid var(--metal-dark); border-radius: 10px; padding: 15px 20px; margin-bottom: 10px; display: flex; justify-content: space-between; align-items: center; transition: all 0.3s ease; }
+        .machine-item:hover { border-color: var(--accent-purple); transform: translateX(5px); }
+        .machine-name { color: var(--accent-cyan); font-size: 16px; font-weight: 600; }
+        .machine-details { color: var(--text-secondary); font-size: 14px; margin-top: 5px; }
+        .category-section { margin-bottom: 40px; }
+        .category-title { color: var(--accent-purple); font-size: 24px; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-prism">
+                        <div class="prism-shape"></div>
+                    </div>
+                </div>
+                <span class="logo-text">
+                    <span class="prism">BIBAJ</span>
+                    <span class="flux">COMPANY</span>
+                </span>
+            </a>
+            
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="mk">MK</button>
+                <button class="lang-btn" data-lang="sq">SQ</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="philosophy-section" style="padding: 80px 20px 60px;">
+        <div class="philosophy-container" style="max-width: 1200px;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+            
+            <h2 class="philosophy-headline" style="font-size: 42px; margin-bottom: 15px;" data-translate="machinery_title">Наша Механизација</h2>
+            <p class="philosophy-subheading" style="margin-bottom: 40px;" data-translate="machinery_subtitle">Професионална градежна опрема за изнајмување</p>
+            
+            <div class="category-section">
+                <h3 class="category-title">🚛 КАМИОНИ</h3>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион Ман Киппер 4aks TGA 410</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион Ман Киппер 4aks TGA 410</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион Ман Киппер 4aks TGA 380</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион Ман Киппер 3aks со Кран TGA 380</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион Ман Киппер 3aks со Кран TGA08</div>
+                        <div class="machine-details">Година: 2010</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Камион тегнач МАН Н29 TGA 480</div>
+                        <div class="machine-details">Година: 2008</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">ПРИКОЛКА OZGUL NSL30</div>
+                        <div class="machine-details">Носивост: 60 тони | Година: 2015</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <h3 class="category-title">🛞 ВАЛАЦИ</h3>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Валак Боксер 12 Тон</div>
+                        <div class="machine-details">Година: 2000</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Валак Бомак 6 Тон</div>
+                        <div class="machine-details">Година: 2002</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Валак Бомак 3 Тон</div>
+                        <div class="machine-details">Година: 2004</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="category-section">
+                <h3 class="category-title">⚙️ ДРУГА ОПРЕМА</h3>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Миксер за Бетон 3m³</div>
+                        <div class="machine-details">6 тони | Година: 1986</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Пикамер 5 тон</div>
+                        <div class="machine-details">Година: 2006</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Вибро Жаба 4.50 тон</div>
+                        <div class="machine-details">Година: 2007</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Пумпа за Бетон 3.5 тон</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Вибро Жаба 3 тон</div>
+                        <div class="machine-details">Година: 2007</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Мини Багер (Коматsу 344) 2.5 тон</div>
+                        <div class="machine-details">Година: 2004</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Пикамер 1.5 тон</div>
+                        <div class="machine-details">Година: 2006</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Машина за набивање</div>
+                        <div class="machine-details">Година: 2003</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Вибратор за бетон</div>
+                        <div class="machine-details">Година: 2013</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Пила за сечење бетон</div>
+                        <div class="machine-details">Година: 2003</div>
+                    </div>
+                </div>
+                <div class="machine-item">
+                    <div>
+                        <div class="machine-name">Машина за сечење асфалт CF-350</div>
+                        <div class="machine-details">Година: 1994</div>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+        </div>
+    </section>
+
+    <script src="translations.js"></script>
+</body>
+</html>

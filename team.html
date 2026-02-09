@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Наш Тим - БИБАЈ КОМПАНИ</title>
+    <link rel="stylesheet" href="templatemo-prism-flux.css">
+    <style>
+        .loader.hidden { display: none !important; }
+        .language-switcher { display: flex; gap: 5px; align-items: center; }
+        @media (max-width: 768px) {
+            .language-switcher { position: fixed; bottom: 20px; right: 15px; z-index: 9999; }
+        }
+        .lang-btn { background: rgba(138, 43, 226, 0.2); border: 1px solid var(--accent-purple); color: var(--text-primary); padding: 5px 12px; border-radius: 5px; cursor: pointer; transition: all 0.3s; font-size: 12px; font-weight: 600; }
+        .lang-btn:hover { background: rgba(138, 43, 226, 0.4); }
+        .lang-btn.active { background: var(--accent-purple); color: white; }
+        .home-btn { display: inline-flex; align-items: center; gap: 10px; padding: 12px 30px; background: linear-gradient(135deg, var(--accent-purple), var(--accent-blue)); border: none; border-radius: 30px; color: var(--text-primary); font-weight: 700; text-transform: uppercase; letter-spacing: 2px; text-decoration: none; transition: all 0.3s ease; box-shadow: 0 5px 15px rgba(153, 69, 255, 0.3); margin: 30px auto; }
+        .home-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 25px rgba(153, 69, 255, 0.5); }
+        .team-member { background: linear-gradient(135deg, rgba(42, 42, 42, 0.5), rgba(26, 26, 26, 0.8)); border: 1px solid var(--metal-dark); border-radius: 15px; padding: 20px; margin-bottom: 15px; }
+        .team-member h4 { color: var(--accent-cyan); margin-bottom: 5px; font-size: 16px; }
+        .team-member p { color: var(--text-secondary); font-size: 14px; margin: 0; }
+        .team-row { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 8px; margin-bottom: 15px; }
+        .team-box { background: linear-gradient(135deg, rgba(42, 42, 42, 0.5), rgba(26, 26, 26, 0.8)); border: 1px solid var(--metal-dark); border-radius: 8px; padding: 12px 8px; display: flex; flex-direction: column; justify-content: center; min-height: 55px; }
+        .team-box h4 { color: var(--accent-cyan); margin: 0; font-size: 13px; text-align: center; line-height: 1.3; }
+        .team-box p { color: var(--text-secondary); font-size: 11px; margin: 3px 0 0 0; text-align: center; }
+        .profession-header { color: var(--accent-purple); margin: 12px 0 8px; font-size: 13px; font-weight: 600; text-transform: uppercase; }
+        .stat-card { padding: 15px; margin-bottom: 15px; height: auto; }
+        .stat-icon { width: 40px; height: 40px; font-size: 20px; margin: 0 auto 10px; }
+        .stat-label { font-size: 14px; margin-bottom: 12px; }
+    </style>
+</head>
+<body>
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon">
+                    <div class="logo-prism">
+                        <div class="prism-shape"></div>
+                    </div>
+                </div>
+                <span class="logo-text">
+                    <span class="prism">BIBAJ</span>
+                    <span class="flux">COMPANY</span>
+                </span>
+            </a>
+            
+            <div class="language-switcher">
+                <button class="lang-btn active" data-lang="mk">MK</button>
+                <button class="lang-btn" data-lang="sq">SQ</button>
+                <button class="lang-btn" data-lang="en">EN</button>
+            </div>
+        </nav>
+    </header>
+
+    <section class="philosophy-section" style="padding: 80px 20px 60px;">
+        <div class="philosophy-container" style="max-width: 1400px;">
+            <div style="text-align: center; margin-bottom: 30px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+            
+            <h2 class="philosophy-headline" style="font-size: 42px; margin-bottom: 15px;" data-translate="team_title">Наш Тим</h2>
+            <p class="philosophy-subheading" style="margin-bottom: 40px;" data-translate="team_subtitle">Професионалци со искуство и посветеност</p>
+            
+            <div class="stats-grid" style="max-width: 1200px; margin: 0 auto;">
+                <div class="stat-card" style="grid-column: span 1;">
+                    <div class="stat-icon">👔</div>
+                    <h3 class="stat-label" data-translate="team_management">Управа</h3>
+                    <div class="team-row">
+                        <div class="team-box"><h4>Амир Емини</h4><p data-translate="position_director">Директор</p></div>
+                    </div>
+                </div>
+
+                <div class="stat-card" style="grid-column: span 1;">
+                    <div class="stat-icon">🏛️</div>
+                    <h3 class="stat-label" data-translate="team_board">Борд на Директори</h3>
+                    <div class="team-row">
+                        <div class="team-box"><h4>Емин Емини</h4></div>
+                        <div class="team-box"><h4>Ибрахим Емини</h4></div>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🎓</div>
+                    <h3 class="stat-label" data-translate="team_engineers">Инженери</h3>
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_civil">Дипломирани градежни инженери:</h4>
+                    <div class="team-member"><h4>Горан Анѓелковиќ</h4></div>
+                    <div class="team-member"><h4>Крсте Симовски</h4></div>
+                    <div class="team-member"><h4>Флакрон Имери</h4></div>
+                    <div class="team-member"><h4>Тања Анѓелковиќ</h4></div>
+                    <div class="team-member"><h4>Разије Емини</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_architect">Дипломирани архитекти:</h4>
+                    <div class="team-member"><h4>Дајана Ничоска</h4></div>
+                    <div class="team-member"><h4>Елмедина Мустафа</h4></div>
+                    <div class="team-member"><h4>Гоце Наумовиќ</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_mechanical">Дипломиран машински инженер:</h4>
+                    <div class="team-member"><h4>Слободан Поповски</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_electrical">Дипломирани електро инженери:</h4>
+                    <div class="team-member"><h4>Хајрула Хасани</h4></div>
+                    <div class="team-member"><h4>Ѓуро Турмакоски</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_forestry">Дипломиран шумарски инженер:</h4>
+                    <div class="team-member"><h4>Весна Наумовиќ</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_hydro">Дипломиран хидро инженер:</h4>
+                    <div class="team-member"><h4>Сашо Терзиоски</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_geodesy">Дипломиран геодет:</h4>
+                    <div class="team-member"><h4>Јакуп Фетаи</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_economist">Дипломирани економисти:</h4>
+                    <div class="team-member"><h4>Даниела Герасимоска</h4><p>Сметководство</p></div>
+                    <div class="team-member"><h4>Рихана Лутфи</h4></div>
+                    
+                    <h4 style="color: var(--accent-purple); margin: 15px 0 10px; font-size: 14px;" data-translate="engineer_lawyer">Правник:</h4>
+                    <div class="team-member"><h4>Алајдин Емини</h4></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🚜</div>
+                    <h3 class="stat-label" data-translate="team_operators">Машино Возачи</h3>
+                    <div class="team-member"><h4>Џемаил Хамзи</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Ќемал Халини</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Фестим Емини</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Намик Рамадани</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Бурим Дурмиши</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Дашурим Елмази</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Ружди Емини</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Лирим Мисими</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                    <div class="team-member"><h4>Авдил Бајрами</h4><p data-translate="operator">Возач на градежни машини</p></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">🔧</div>
+                    <h3 class="stat-label" data-translate="team_skilled">ВКВ Работници</h3>
+                    <div class="team-member"><h4>Авди Мемиши</h4></div>
+                    <div class="team-member"><h4>Имер Зулбеари</h4></div>
+                    <div class="team-member"><h4>Дрилон Зулбеари</h4></div>
+                    <div class="team-member"><h4>Ариф Ракипи</h4></div>
+                    <div class="team-member"><h4>Муамед Велија</h4></div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon">👷</div>
+                    <h3 class="stat-label" data-translate="team_workers">Општи Работници</h3>
+                    <div class="team-member"><h4>Бујар Емини</h4></div>
+                    <div class="team-member"><h4>Ферди Лутфи</h4></div>
+                    <div class="team-member"><h4>Мирсат Емини</h4></div>
+                    <div class="team-member"><h4>Шпресим Елмази</h4></div>
+                    <div class="team-member"><h4>Џемадин Адеми</h4></div>
+                    <div class="team-member"><h4>Шпендим Абази</h4></div>
+                    <div class="team-member"><h4>Валдрин Емини</h4></div>
+                </div>
+            </div>
+
+            <div style="text-align: center; margin-top: 40px;">
+                <a href="index.html" class="home-btn">🏠 <span data-translate="back_home">Назад кон Почетна</span></a>
+            </div>
+        </div>
+    </section>
+
+    <script src="translations.js"></script>
+</body>
+</html>
